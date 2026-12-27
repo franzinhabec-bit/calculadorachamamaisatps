@@ -1,0 +1,110 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Calcule sua posição num futuro CF3 - #ChamaMaisATPS</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6fb;color:#142b4a;font:1rem/1.5 system-ui,sans-serif}main,header{width:min(94%,990px);margin:auto}header,header b,.line{display:flex;align-items:center;justify-content:space-between;gap:10px}header{padding:24px 0;border-bottom:1px solid #d5dfeb}header b{font-size:1.16rem;letter-spacing:-.6px}header span,small,footer{font-size:.9rem;color:#49607a}h1{font-size:clamp(2rem,5vw,3rem);letter-spacing:-.045em;line-height:1.1;margin:42px 0 10px}p{margin:0 0 26px;color:#49607a}article{display:grid;grid-template-columns:4fr 5fr;gap:22px}section{background:white;border:1px solid #dce4ee;padding:30px;border-radius:20px;box-shadow:0 6px 22px #193b6507}h2{font-size:1.25rem;margin:0 0 24px}label{display:block;font-weight:600;margin:20px 0 8px}input{width:100%;color:inherit;padding:12px 16px;border:1px solid #abbed4;border-radius:10px;font:600 1.32rem system-ui}input:focus{outline:3px solid #97cdff}small{display:block;margin-top:6px}aside{border-top:1px solid #dce4ee;margin-top:24px;padding-top:18px}#results{padding:0;overflow:hidden}.veredito{display:block;background:#123560;color:white;padding:26px 30px}.veredito[data-ok="true"]{background:#116047}.veredito[data-ok="false"]{background:#814009}#status{font-size:clamp(1.5rem,3vw,2rem);line-height:1.2;margin:0}.rows{padding:10px 30px 24px}.line{padding:13px 0;border-bottom:1px solid #e3eaf2}.line strong{white-space:nowrap;font-size:1.1rem}footer{margin:24px 0 40px} @media(max-width:760px){article{grid-template-columns:1fr}main,header{width:91%}section,.veredito{padding:21px}.rows{padding:6px 21px 20px}header span{font-size:.8rem}h1{margin-top:26px}}
+[hidden]{display:none!important}#summary{font-size:.875rem;color:#596b80;padding:6px 0 14px;border-bottom:1px solid #e3eaf2}
+fieldset{border:0;padding:0;margin:16px 0;min-width:0}legend{font-weight:600;padding:0}.choices{display:flex;gap:6px}.choices label{flex:1;position:relative;margin:7px 0 0}.choices input{position:absolute;opacity:0;width:1px}.choices span{display:block;padding:10px 0;text-align:center;border:1px solid #abbed4;border-radius:9px;cursor:pointer}.choices input:checked+span{background:#123560;color:white;border-color:#123560}.choices input:focus-visible+span{outline:3px solid #56a9ee}.choices input:disabled+span{background:#edf1f6;color:#647386;cursor:default;text-decoration:line-through}
+#transfer{width:auto;accent-color:#123560}#option{font-size:.9rem}article{align-items:start}section{min-width:0}.line strong{white-space:normal;text-align:right}summary{cursor:pointer;font-weight:600}details{margin-top:20px}#context{margin-bottom:10px;font-weight:500}h2{margin-bottom:16px}
+
+body{background:#eff7fc;color:#081b3c}
+.hero{background:#081b3c;color:white;position:relative}
+.hero:after{content:"";display:block;height:6px;background:linear-gradient(90deg,#1276f8 20%,#9872de 20% 40%,#43c6a7 40% 60%,#ffda28 60% 80%,#ff953e 80%)}
+header{padding:26px 0 32px;border:0;gap:20px}
+header a{font-weight:800;color:#76e1da;font-size:1.22rem;text-decoration:none}
+header a:hover{text-decoration:underline}
+header img{width:clamp(150px,21vw,218px);height:auto;display:block;border-radius:50%}
+h1{font-size:clamp(2.4rem,5vw,3.7rem);font-weight:850;margin:14px 0 22px}
+h1 em{position:relative;font-style:normal;display:inline-block}
+h1 svg{position:absolute;bottom:-.22em;left:0;width:100%;height:.23em}
+header p{color:#e2f1ff;margin:0;font-size:1.08rem}
+article{margin-top:28px}
+section{box-shadow:0 6px 22px #0a35660b;border-color:#d1e2ef}
+.choices input:checked+span{background:#075dcc;border-color:#075dcc}
+.choices input:enabled:not(:checked)+span:hover{background:#e7f5ff;border-color:#1276f8}
+.choices input:focus-visible+span,input:focus{outline:3px solid #12a9a6;outline-offset:2px}
+.veredito{background:#075dcc}
+.veredito[data-ok=true]{background:#006c53}
+.veredito[data-ok=false]{background:#974208}
+#context{font-weight:700;color:#fff}
+summary{color:#0753ad}
+footer{padding-bottom:24px}
+.campaign{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;border-top:1px solid #c6dce9;margin-top:18px;padding-top:16px}
+.campaign a{font-size:1rem;color:#064fa9;font-weight:700;text-underline-offset:4px}
+.campaign span{letter-spacing:3px}
+@media(max-width:760px){
+header{position:relative;padding:20px 0 24px;display:block}
+header img{position:absolute;right:0;top:15px;width:clamp(90px,25vw,138px)}
+header a{font-size:1rem}h1{font-size:clamp(1.8rem,6.9vw,2.75rem);width:68%;margin:10px 0 20px}h1 br{display:none}
+header p{font-size:1rem}article{margin-top:18px;gap:16px}
+}
+</style><link rel="icon" type="image/png" href="icone-cf3.png">
+<div class="hero"><header><div><a href="https://linktr.ee/chamamaisatps" target="_blank" rel="noopener noreferrer">#ChamaMaisATPS</a>
+<h1>Calcule sua posição <br>num futuro <em>CF3<svg viewBox="0 0 320 14" preserveAspectRatio="none" aria-hidden="true"><path fill="#ffd529" d="M0 10Q116 -7 320 5L306 9Q147 5 9 14Z"/></svg></em></h1>
+<p>Cadastro de reserva de ATPS · CPNU 1</p></div>
+<img src="chamamaisatps.png" width="1080" height="1080" alt="Chama + ATPS, megafone diante de uma multidão"></header></div>
+<main><article><section><h2>Dados da simulação</h2><fieldset><legend>Bloco</legend><div class="choices"><label><input type="radio" name="b" id="b2" value="2"><span>2</span></label><label><input type="radio" name="b" id="b4" value="4"><span>4</span></label><label><input type="radio" name="b" id="b5" value="5"><span>5</span></label></div></fieldset><fieldset><legend>Modalidade</legend><div class="choices"><label><input type="radio" name="m" id="mAC" value="AC"><span>AC</span></label><label><input type="radio" name="m" id="mPPP" value="PPP"><span>PPP</span></label><label><input type="radio" name="m" id="mPcD" value="PcD"><span>PcD</span></label></div></fieldset>
+<small>AC · Ampla concorrência<br>PPP · Pessoas pretas e pardas<br>PcD · Pessoas com deficiência</small>
+<small hidden id="empty">A lista PcD do Bloco 4 está esgotada.</small>
+<label hidden id="option"><input type="checkbox" id="transfer"> Simular a reversão da vaga remanescente PcD para a AC (a confirmar pelo MGI)</label>
+<label for="pos">Sua posição na lista da modalidade</label><input id="pos" type="text" autocomplete="off" pattern="[0-9]+" inputmode="numeric" placeholder="Ex. 100" aria-describedby="position-help">
+<small id="position-help">Não sabe sua posição atualmente? <a href="lista-atps-2026-12-04.pdf" target="_blank" rel="noopener noreferrer" style="color:#0753ad;font-weight:650;text-underline-offset:3px">Confira aqui a lista mais atualizada.</a><br>PDF de 04/12/2026 · Abre em nova aba</small>
+<label for="novas">Novas vagas de ATPS em todos os blocos</label><input id="novas" type="number" min="0" inputmode="numeric" value="500">
+<small>Informe apenas o número de novas vagas autorizadas por decreto. A calculadora soma automaticamente as 49 vagas remanescentes do CF2, respeitando a distribuição por bloco e modalidade.</small></section>
+<section id="results" aria-live="polite"><div class="veredito"><div id="context">ATPS · CPNU 1</div><h2 id="status">Escolha o bloco e a modalidade</h2></div>
+<div class="rows"><small id="summary"></small><div id="data" hidden>
+
+<div class="line"><span id="dropLabel"></span><strong id="drop"></strong></div>
+<div class="line">Percentual de desistência necessário<strong id="rate"></strong></div><small id="note"></small></div>
+<details><summary>Como funciona o cálculo</summary><small>Os blocos 2 e 4 recebem 4% cada, com arredondamento para baixo. O Bloco 5 recebe o restante. Em cada bloco, a simulação reserva 20% para PPP (arredondando a partir de 0,5 para cima) e 5% para PcD (arredondando para cima). As demais vagas ficam na AC.</small>
+<small>No Bloco 4, a simulação soma à AC as novas vagas PcD porque a lista se esgotou. A reversão da vaga PcD remanescente é opcional.</small>
+<small>As 49 remanescentes do CF2 entram depois do rateio. Na ordem AC, PPP e PcD, são 6, 0 e 0 no Bloco 2, 6, 1 e 1 no Bloco 4 e 19, 13 e 3 no Bloco 5.</small></details></div></section></article>
+<footer>Simulação não oficial. A ordem de alternância das cotas, decisões judiciais e alterações nas listas podem mudar o resultado. A possibilidade de transferência de vagas entre blocos em caso de esgotamento de uma lista está sendo verificada junto às autoridades responsáveis pelo concurso.<div class="campaign"><a href="https://www.instagram.com/aprovadosatps" target="_blank" rel="noopener noreferrer">Conheça a campanha #ChamaMaisATPS</a><span aria-hidden="true">💙💜💚💛🧡</span></div><small style="margin-top:14px;text-align:center">Uma parceria <b>Data Fran</b> e <b>ChatGPT</b></small></footer></main>
+<script>
+const el=id=>document.getElementById(id);
+const fixed={2:{AC:6,PPP:0,PcD:0},4:{AC:6,PPP:1,PcD:1},5:{AC:19,PPP:13,PcD:3}};
+function split(n,b){
+ const small=Math.floor(n/25);
+ const size=b===5?n-2*small:small;
+ const PPP=Math.round(size/5), PcD=b===4?0:Math.ceil(size/20);
+ return {AC:size-PPP-PcD,PPP,PcD};
+}
+function calc(){
+ const b=Number(document.querySelector('[name=b]:checked')?.value);
+ el('mPcD').disabled=b===4;
+ if(b===4)el('mPcD').checked=false;
+ const m=document.querySelector('[name=m]:checked')?.value;
+ const optional=b===4&&m==='AC';
+ el('option').hidden=!optional;
+ el('empty').hidden=b!==4;
+ const position=el('pos').value.trim();
+ const p=/^[0-9]+$/.test(position)?Number(position):NaN;
+ const n=el('novas').valueAsNumber;
+ const status=el('status');
+ el('context').textContent=b&&m?'Bloco '+b+' · '+m:'ATPS · CPNU 1';
+ status.parentElement.dataset.ok='';
+ el('data').hidden=true;
+ el('summary').hidden=false;
+ status.textContent=!b?'Escolha seu bloco':!m?'Escolha sua modalidade':'Informe sua posição e as novas vagas';
+ el('summary').textContent='O resultado aparece automaticamente assim que você preencher os dados.';
+ if(b&&m&&position&&(!Number.isSafeInteger(p)||p<1)){
+   status.textContent='Digite uma posição inteira a partir de 1';
+   el('summary').textContent='Use apenas algarismos, como 100.';
+   return;
+ }
+ if(!b||!m||!Number.isSafeInteger(p)||p<1||!Number.isSafeInteger(n)||n<0||n>Number.MAX_SAFE_INTEGER-49)return;
+ const fresh=split(n,b)[m], rem=fixed[b][m]+Number(optional&&el('transfer').checked);
+ const r=fresh+rem,d=Math.max(0,p-r);
+ el('data').hidden=false;
+ status.parentElement.dataset.ok=String(!d);
+ status.textContent=d?'Você ainda não seria convocado':'Parabéns, você seria convocado';
+
+ el('summary').hidden=!d;
+ el('summary').textContent=r?'Com '+n+(n===1?' nova vaga':' novas vagas')+' de ATPS, a lista '+m+' do Bloco '+b+' receberia '+fresh+(fresh===1?' vaga nova':' vagas novas')+' e '+rem+(rem===1?' remanescente':' remanescentes')+'. O último candidato convocado seria o da posição '+r+'.':'Nenhuma vaga chegaria a esta lista. Sem uma convocação inicial, as desistências não fazem a lista avançar.';
+
+
+
+ el('dropLabel').textContent='Desistências necessárias na '+m;
+ el('drop').textContent=r?d+(d===1?' candidato':' candidatos'):'—';
+ el('rate').textContent=r?(100*d/r).toLocaleString('pt-BR',{maximumFractionDigits:2})+'%':'—';
+ el('note').textContent=!r?'':!d?'Nenhuma desistência necessária.':'Percentual calculado sobre '+r+(r===1?' vaga':' vagas')+' da sua lista, com reposição na mesma modalidade.'+(d>r?' Acima de 100%, também seriam necessárias desistências nas reposições.':'');
+}
+document.addEventListener('input',calc);calc();
+</script></html>
